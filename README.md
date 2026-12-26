@@ -45,13 +45,11 @@ To help businesses grow online with creative marketing solutions, effective adve
 
 I'm open to freelance opportunities, collaborations, and digital marketing projects.
 
-- LinkedIn: [https://www.linkedin.com/in/sumairaibrardigitalmarketer/]
-- Facebook: [https://web.facebook.com/Sumairaibrardigitalmarketer/]
+- LinkedIn: [https://www.linkedin.com/in/sumairaibrardigitalmarketer]
+- Facebook: [https://web.facebook.com/Sumairaibrardigitalmarketer]
 - Email: [sumairaibrarmarketer@gmail.com]
 
 ---[Sumaira Ibrar Marketer (5).pdf](https://github.com/user-attachments/files/36872446/Sumaira.Ibrar.Marketer.5.pdf)
-[Sumaira Ibrar Marketer (5).pdf](https://github.com/user-attachments/files/36872412/Sumaira.Ibrar.Marketer.5.pdf)
-
 
 ⭐ Thank you for visiting my portfolio!
 
